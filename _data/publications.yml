@@ -2,6 +2,18 @@
 # Preprints use plain citations; authors and links are optional.
 # Keep the actual title and author order. Bold only the homepage owner's name.
 accepted:
+  - title: "Share the Schema, Keep the Residual: Privacy-Constrained Federated Skill Transfer for LLM Agents"
+    authors: "**Qiyu Qin**, JieMing Zheng, Yichen Li, Haozhao Wang, Xiong Yongfu, Daiming Kuang, Yi Wang, YI LIU, wangshi.ww, Ruixuan Li"
+    venue: "AAAI Conference on Artificial Intelligence (AAAI)"
+    year: 2027
+    note: "CCF-A"
+    paper: "https://openreview.net/forum?id=J6IS2OcnMU"
+  - title: "Releasable Is Not Transferable: Certified Release and Transport of Federated Agent Skills"
+    authors: "**Qiyu Qin**, JieMing Zheng, Xiuying Wang, Hanlin Cai, Bo Liu, Yichen Li, Ozgur B. Akan"
+    venue: "AAAI Conference on Artificial Intelligence (AAAI)"
+    year: 2027
+    note: "CCF-A"
+    paper: "https://openreview.net/forum?id=23ggrUYC1U"
   - title: "Who Should Evolve? Uncertainty-Aware Role Bottleneck Inference for Multi-Agent LLM Training"
     authors: "**Qiyu Qin**, Yichen Li, Haozhao Wang, Tianzhe Xiao, Hao Zhou, Imran Razzak, Ruixuan Li"
     venue: "Advances in Neural Information Processing Systems (NeurIPS)"
@@ -25,12 +37,6 @@ preprints:
     authors: ""
     paper: ""
   - title: "Forgetting without Breaking: Structure-aware Unlearning for Sequential Recommender System"
-    authors: ""
-    paper: ""
-  - title: "Share the Schema, Keep the Residual: Privacy-Constrained Federated Skill Transfer for LLM Agents"
-    authors: ""
-    paper: ""
-  - title: "Releasable Is Not Transferable: Certified Release and Transport of Federated Agent Skills"
     authors: ""
     paper: ""
   - title: "A Systematic Survey on Federated Sequential Recommendation"
